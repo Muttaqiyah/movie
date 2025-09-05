@@ -1,0 +1,244 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: #fff;
+    transition: background 0.3s, color 0.3s;
+}
+
+nav {
+    background-color: #111;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    transition: background 0.3s, color 0.3s;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li {
+    display: inline;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #f39c12;
+}
+
+/* Toggle button */
+#toggle-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    padding: 5px 10px;
+    transition: 0.3s;
+}
+
+#toggle-btn:hover {
+    color: #f39c12;
+}
+
+/* Mobile menu button */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 4px;
+}
+
+.menu-toggle span {
+    width: 25px;
+    height: 3px;
+    background: #fff;
+}
+
+/* Light mode styles */
+body.light {
+    background: #f4f4f4;
+    color: #111;
+}
+
+nav.light {
+    background: #fff;
+    color: #111;
+}
+
+nav.light a {
+    color: #111;
+}
+
+nav.light #toggle-btn {
+    color: #111;
+}
+
+.search-container {
+    position: relative;
+    width: 350px;
+    margin: 20px auto;
+}
+
+.search-bar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.search-bar input {
+    width: 250px;
+    padding: 10px;
+    border: none;
+    border-radius: 20px 0 0 20px;
+    outline: none;
+    font-size: 16px;
+}
+
+.search-bar button {
+    padding: 10px 15px;
+    border: none;
+    background: #e50914;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.search-bar button:hover {
+    background: #f40612;
+}
+
+.clear-btn {
+    border-radius: 0 20px 20px 0;
+    background: #444;
+    margin-left: 5px;
+}
+
+.clear-btn:hover {
+    background: #666;
+}
+
+/* Suggestion box */
+.suggestions {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #222;
+    border-radius: 0 0 8px 8px;
+    max-height: 200px;
+    overflow-y: auto;
+    display: none;
+    z-index: 10;
+}
+
+.suggestions div {
+    padding: 10px;
+    cursor: pointer;
+    text-align: left;
+}
+
+.suggestions div:hover {
+    background: #333;
+}
+
+.movies {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.movie {
+    background: #222;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    width: 200px;
+    text-align: center;
+}
+
+.movie iframe {
+    width: 100%;
+    height: 120px;
+    border: none;
+}
+
+.c {
+    background-color: #222;
+    color: #fff;
+    transition: background 0.3s, color 0.3s;
+    border: 0 solid;
+    height: 40ch;
+    width: 95%;
+    margin-left: 60px;
+
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+
+}
+
+body.light .c {
+    background-color: white;
+    color: #111;
+}
+
+.c>h1 {
+    padding-left: 50px;
+    font-weight: 900;
+    font-style: italic;
+    font-display: fallback;
+}
+
+.c>h3 {
+    padding-left: 40px;
+    padding-bottom: 60px;
+    font-weight: 900;
+    font-style: italic;
+    font-display: fallback;
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background: #111;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 200px;
+        padding: 10px;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+}

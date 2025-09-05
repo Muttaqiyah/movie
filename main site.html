@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MMovie site</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+    <nav id="navbar">
+        <div class="logo">🎬 MMovies</div>
+        <ul class="nav-links">
+            <li><a href="main site.html">Home</a></li>
+            <li><a href="#">Movies</a></li>
+            <li><a href="#">Series</a></li>
+            <li><a href="Anime.html">Anime</a></li>
+            <li><a href="#">cartoon</a></li>
+            <li><a href="#">animation</a></li>
+            <li><a href="redirect3.html">MMovies</a></li>
+            <li><a href="#">Downloadable</a></li>
+        </ul>
+        <button id="toggle-btn">☀️ Light Mode</button>
+        <div class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('show')">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <section style="padding: 40px; text-align: center;">
+        <h1>Welcome to MMovies Website 🍿</h1>
+        <h6>Fast Download</h6>
+    </section>
+
+    <div class="slideshow-container">
+        <div class="slide active"><img src="https://picsum.photos/1920/1080" alt="slide1">
+        </div>
+        <div class="slide"><img src="https://picsum.photos/2000/1200" alt="slide2">
+        </div>
+        <div class="slide"><img
+                src="https://m.media-amazon.com/images/M/MV5BNjIyMTZkYTItMDMzYy00OTgwLWE1Y2MtNDdlZGZmOTZkMGMzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                alt="slide3"></div>
+        <div class="slide">
+            <img src="https://d2j05qp2jb3mfw.cloudfront.net/film-artwork/297970/_1200x630_fit_center-center_82_none/Sneaks_1Sht_Art_R3_v8M.jpg?mtime=1728069176"
+                alt="slide2">
+        </div>
+
+        <div class="slide">
+            <img src="https://m.media-amazon.com/images/M/MV5BNjIyMTZkYTItMDMzYy00OTgwLWE1Y2MtNDdlZGZmOTZkMGMzXkEyXkFqcGc@._V1_FMjpg_UX2000_.jpg"
+                alt="slide3">
+        </div>
+
+        <div class="slide">
+            <img src="https://picsum.photos/id/1015/1920/1080" alt="slide4">
+        </div>
+
+        <div class="slide">
+            <img src="https://picsum.photos/id/1016/1920/1080" alt="slide5">
+        </div>
+
+        <div class="slide">
+            <img src="https://picsum.photos/id/1019/1920/1080" alt="slide6">
+        </div>
+
+        <div class="slide">
+            <img src="https://picsum.photos/id/1024/1920/1080" alt="slide7">
+        </div>
+
+        <div class="slide">
+            <img src="https://picsum.photos/id/1032/1920/1080" alt="slide8">
+        </div>
+
+        <a class="prev" onclick="changeSlide(-1)">❮</a>
+        <a class="next" onclick="changeSlide(1)">❯</a>
+    </div>
+
+    <div class="search-container">
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Search movies...">
+            <button onclick="searchMovie()">Search</button>
+            <button class="clear-btn" onclick="clearSearch()">Clear</button>
+        </div>
+        <div class="suggestions" id="suggestions"></div>
+    </div>
+
+    <!-- Movies -->
+    <div class="movies" id="moviesList">
+        <div class="movie" data-title="Avengers">
+            <h3>Avengers</h3>
+            <iframe src="https://www.youtube.com/embed/eOrNdBpGMv8"></iframe>
+        </div>
+        <div class="movie" data-title="Inception">
+            <h3>Inception</h3>
+            <iframe src="https://www.youtube.com/embed/YoHD9XEInc0"></iframe>
+        </div>
+        <div class="movie" data-title="Interstellar">
+            <h3>Interstellar</h3>
+            <iframe src="https://www.youtube.com/embed/zSWdZVtXT7E"></iframe>
+        </div>
+        <div class="movie" data-title="The Dark Knight">
+            <h3>The Dark Knight</h3>
+            <iframe src="https://www.youtube.com/embed/EXeTwQWrcwY"></iframe>
+        </div>
+    </div>
+    <main>
+        <div id="c" class="c">
+            <h4>Project</h4>
+            <p></p><br>
+            <h1> 🎬 MMovies</h1>
+            <p></p><br>
+            <h3>
+                Watch or download any movie,anime or cartoons u find interesting. We have videos from youtube and some
+                aint<br> worry not you can download your fav anime,We update every new anime.
+            </h3>
+        </div>
+        <br>
+        <p></p>
+        <!--Anime-->
+        <a href="Anime.html" class="ani">ANIME</a>
+        <br>
+        <p></p>
+        <div class="co">
+            <div class="card movie">
+                <a href="download.html">
+                    <img src="https://external-preview.redd.it/disc-clevatess-majuu-no-ou-to-akago-to-shikabane-no-yuusha-v0-ZYKi0GbYMcO0UIATSmB5CmJh7UgWawwyPUeXK3YX85I.jpg?width=640&crop=smart&auto=webp&s=2b0ff628186ba383ca5b8f6f81c9ba64f57282ec"
+                        alt="">
+                </a>
+                <h3>Clevatess</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+            <div class="card movie">
+                <a href="">
+                    <img src="https://m.media-amazon.com/images/M/MV5BYzk2ODAyZjctNjExNS00ZDk0LWE1ZDMtZmIyNzI2NjNjNjllXkEyXkFqcGc@._V1_.jpg"
+                        alt="">
+                </a>
+                <h3>Dororo</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+            <div class="card movie">
+                <a href="">
+                    <img src="https://m.media-amazon.com/images/M/MV5BYWFhOWMxNTYtZThiMi00ZmQ5LTlmODktN2QwNzUyZjMyZGQzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                        alt="">
+                </a>
+                <h3>Dandadan</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+            <div class="card movie">
+                <a href="">
+                    <img src="https://m.media-amazon.com/images/M/MV5BNGYzNDFmMjgtZjFlMi00Yzg5LTkxMmEtOGY0N2FjNGNjZjA1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                        alt="">
+                </a>
+                <h3>dead mount death play</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+            <div class="mobile">
+                <a href="">
+                    <h1>More</h1>
+                </a>
+            </div>
+        </div>
+        <br>
+        <p></p>
+        <!--ANIMATION-->
+        <a href="Animation.html" class="ani">ANIMATION</a>
+        <br>
+        <p></p>
+        <div class="co">
+            <div class="card movie">
+                <a href="sneak download.html">
+                    <img src="https://d2j05qp2jb3mfw.cloudfront.net/film-artwork/297970/_1200x630_fit_center-center_82_none/Sneaks_1Sht_Art_R3_v8M.jpg?mtime=1728069176"
+                        alt="">
+                </a>
+                <h3>Sneakers</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+            <div class="card movie">
+                <a href="Wondla download.html">
+                    <img src="https://m.media-amazon.com/images/M/MV5BZmU5YzNiOGQtMWU2ZS00NjA4LWIwMzEtZDQzZTE3NTBlMDBjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                        alt="">
+                </a>
+                <h3>Wondla</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+            <div class="card movie">
+                <a href="Eyes of wakanda download.html">
+                    <img src="https://cdn.marvel.com/content/2x/eyesofwakanda_lob_crd_02.jpg" alt="">
+                </a>
+                <h3>Eyes of wakanda</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+            <div class="card movie">
+                <a href="WOLF KING DOWNLOAD.html">
+                    <img src="https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p29720038_b_v8_aa.jpg"
+                        alt="">
+                </a>
+                <h3>Wolf king</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+        </div>
+        <!--Movies-->
+        <br>
+        <p></p>
+        <a href="Anime.html" class="ani">Movies</a>
+        <br>
+        <p></p>
+        <div class="co">
+            <div class="card movie">
+                <a href="Good boy download.html">
+                    <img src="https://m.media-amazon.com/images/M/MV5BNjIyMTZkYTItMDMzYy00OTgwLWE1Y2MtNDdlZGZmOTZkMGMzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                        alt="">
+                </a>
+                <h3>Good boy</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+            <div class="card movie">
+                <a href="madea d.html">
+                    <img src="https://m.media-amazon.com/images/M/MV5BNzQ1ODQwMmMtMjM5NS00ZTZmLTgzMzQtNWZhNDYyMGY2MWQyXkEyXkFqcGc@._V1_.jpg"
+                        alt="">
+                </a>
+                <h3>Madea homecoming</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+            <div class="card movie">
+                <a href="Madea's Destination Wedding.html">
+                    <img src="https://m.media-amazon.com/images/M/MV5BNzg5NGM0ZTUtYWNmZS00NDc5LWJiNjQtNDI2NDUxMGU5ZmQwXkEyXkFqcGc@._V1_.jpg"
+                        alt="">
+                </a>
+                <h3>Madea's Destination Wedding</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+            <div class="card movie">
+                <a href="Madea Gets a Job-480P.html">
+                    <img src="https://resizing.flixster.com/a6wJ9lSGYHM3youuI_DvBK3EEhc=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2I0NTc4NGQ4LWIyMDQtNGE2Yi1iZjExLTJjZjE3Yzc4MjdmZS5qcGc="
+                        alt="">
+                </a>
+                <h3>Madea got a job </h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+        </div>
+        <!--SERIES-->
+        <br>
+        <p></p>
+        <a href="Anime.html" class="ani">SERIES</a>
+        <br>
+        <p></p>
+        <div class="co">
+            <div class="card movie">
+                <a href="fetal seduction download.html">
+                    <img src="https://dnm.nflximg.net/api/v6/2DuQlx0fM4wd1nzqm5BFBi6ILa8/AAAAQSIrKlCIt5W_CYXPp5jwhDsWkeEIwMFF25Hjh_jaQUJOF9QqFrSSl3gnp584eRhXmmbgql2ioIjGEneTWW3p7VX-ECy9PERJB5-_Pd7W8dHeRzbny0i3TZxYQrlF3j8N7--Z8slt40gMeiBnPxHyATS-.jpg?r=76c"
+                        alt="">
+                </a>
+                <h3>Fatal seduction</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+            <div class="card movie">
+                <a href="Kesari download.html">
+                    <img src="https://nollywire.com/wp-content/uploads/2023/06/Kesari-2023-Nollywire-823x1024.jpg"
+                        alt="">
+                </a>
+                <h3>Kesari</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+            <div class="card movie">
+                <a href="WEDNESDAY.html">
+                    <img src="https://i.scdn.co/image/ab67616d0000b273bdab327ceda7f3f61187e962" alt="">
+                </a>
+                <h3>Wednesday s2</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+            <div class="card movie">
+                <a href="Madea Gets a Job-480P.html">
+                    <img src="https://resizing.flixster.com/a6wJ9lSGYHM3youuI_DvBK3EEhc=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2I0NTc4NGQ4LWIyMDQtNGE2Yi1iZjExLTJjZjE3Yzc4MjdmZS5qcGc="
+                        alt="">
+                </a>
+                <h3>Madea got a job</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+        </div>
+    </main>
+    <script src="main.js"></script>
+    <script>
+        const btn =
+            document.getElementById("toggle-btn");
+        btn.addEventListener("click", () => {
+            document.body.classList.toggle("light");
+            btn.textContent = document.body.classList.contains("light")
+                ? "🌑 dark mode "
+                : "☀️ light mode";
+        });
+        let slideIndex = 0;
+        let slides = document.querySelectorAll(".slide");
+
+        function showSlide(n) {
+            slides.forEach((slide, i) => {
+                slide.classList.remove("active");
+                if (i === n) slide.classList.add("active");
+            });
+        }
+
+        function changeSlide(n) {
+            slideIndex = (slideIndex + n + slides.length) % slides.length;
+            showSlide(slideIndex);
+        }
+
+        // Auto play
+        setInterval(() => {
+            changeSlide(1);
+        }, 4000); // 4 seconds
+    </script>
+</body>
+
+</html>

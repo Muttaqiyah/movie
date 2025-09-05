@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime</title>
+    <link rel="stylesheet" href="Anime.css">
+</head>
+
+<body>
+    <nav id="navbar">
+        <div class="logo">🎬 MMovies</div>
+        <ul class="nav-links">
+            <li><a href="main site.html">Home</a></li>
+            <li><a href="#">Movies</a></li>
+            <li><a href="#">Series</a></li>
+            <li><a href="Anime.html">Anime</a></li>
+            <li><a href="#">cartoon</a></li>
+            <li><a href="#">animation</a></li>
+            <li><a href="redirect3.html">MMovies</a></li>
+            <li><a href="#">Downloadable</a></li>
+        </ul>
+        <button id="toggle-btn">☀️ Light Mode</button>
+        <div class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('show')">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <section style="padding: 40px; text-align: center;">
+        <h1>Welcome to MMovies Website 🍿</h1>
+    </section>
+
+    <div class="search-container">
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Search movies...">
+            <button onclick="searchMovie()">Search</button>
+            <button class="clear-btn" onclick="clearSearch()">Clear</button>
+        </div>
+        <div class="suggestions" id="suggestions"></div>
+    </div>
+
+    <!-- Movies -->
+    <div class="movies" id="moviesList">
+        <div class="movie" data-title="Avengers">
+            <h3>Avengers</h3>
+            <iframe src="https://www.youtube.com/embed/eOrNdBpGMv8"></iframe>
+        </div>
+        <div class="movie" data-title="Inception">
+            <h3>Inception</h3>
+            <iframe src="https://www.youtube.com/embed/YoHD9XEInc0"></iframe>
+        </div>
+        <div class="movie" data-title="Interstellar">
+            <h3>Interstellar</h3>
+            <iframe src="https://www.youtube.com/embed/zSWdZVtXT7E"></iframe>
+        </div>
+        <div class="movie" data-title="The Dark Knight">
+            <h3>The Dark Knight</h3>
+            <iframe src="https://www.youtube.com/embed/EXeTwQWrcwY"></iframe>
+        </div>
+    </div>
+    <main>
+        <div id="c" class="c">
+            <h4>Project</h4>
+            <p></p><br>
+            <h1> 🎬 MMovies</h1>
+            <p></p><br>
+            <h3>
+                Watch or download any movie,anime or cartoons u find interesting. We have videos from youtube and some
+                aint<br> worry not you can download your fav anime,We update every new anime.
+            </h3>
+        </div>
+        <br>
+        <p></p>
+        <br>
+        <p></p>
+        <div class="co">
+            <div class="card movie">
+                <a href="download.html">
+                    <img src="https://external-preview.redd.it/disc-clevatess-majuu-no-ou-to-akago-to-shikabane-no-yuusha-v0-ZYKi0GbYMcO0UIATSmB5CmJh7UgWawwyPUeXK3YX85I.jpg?width=640&crop=smart&auto=webp&s=2b0ff628186ba383ca5b8f6f81c9ba64f57282ec"
+                        alt="">
+                </a>
+                <h3>Clevatess</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+            <div class="card movie">
+                <a href="">
+                    <img src="https://m.media-amazon.com/images/M/MV5BYzk2ODAyZjctNjExNS00ZDk0LWE1ZDMtZmIyNzI2NjNjNjllXkEyXkFqcGc@._V1_.jpg"
+                        alt="">
+                </a>
+                <h3>Dororo</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+            <div class="card movie">
+                <a href="">
+                    <img src="https://m.media-amazon.com/images/M/MV5BYWFhOWMxNTYtZThiMi00ZmQ5LTlmODktN2QwNzUyZjMyZGQzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                        alt="">
+                </a>
+                <h3>Dandadan</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+            <div class="card movie">
+                <a href="">
+                    <img src="https://m.media-amazon.com/images/M/MV5BNGYzNDFmMjgtZjFlMi00Yzg5LTkxMmEtOGY0N2FjNGNjZjA1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                        alt="">
+                </a>
+                <h3>dead mount death play</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+            <div class="card movie">
+                <a href="sneak download.html">
+                    <img src="https://mediaproxy.tvtropes.org/width/1200/https://static.tvtropes.org/pmwiki/pub/images/goldenboybig.png"
+                        alt="">
+                </a>
+                <h3>Golden boy</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+            <div class="card movie">
+                <a href="Jibaku download.html">
+                    <img src="https://cdn.myanimelist.net/s/common/uploaded_files/1743341962-ba701e021344d2d25b008b3bd670ee10.jpeg"
+                        alt="">
+                </a>
+                <h3>Jibaku</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+            <div class="card movie">
+                <a href="GACHIAKUTA.html">
+                    <img src="https://static.animecorner.me/2024/06/1718242680-48f1b8fa3907e9dd328b70b13b258d0d.png"
+                        alt="">
+                </a>
+                <h3>GACHIAkUTA</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+            <div class="card movie">
+                <a href="download witch'death.html">
+                    <img src="https://m.media-amazon.com/images/M/MV5BOTliMGEzMzEtM2U4Zi00Y2U3LTg4NDQtZjYyNDM2YTRkYzkxXkEyXkFqcGc@._V1_.jpg"
+                        alt="">
+                </a>
+                <h3>Once Upon A Withch's Death </h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+            <div class="card movie">
+                <a href="">
+                    <img src="https://m.media-amazon.com/images/M/MV5BNGYzNDFmMjgtZjFlMi00Yzg5LTkxMmEtOGY0N2FjNGNjZjA1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                        alt="">
+                </a>
+                <h3>dead mount death play</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+            <div class="card movie">
+                <a href="sneak download.html">
+                    <img src="https://m.media-amazon.com/images/M/MV5BNGYzNDFmMjgtZjFlMi00Yzg5LTkxMmEtOGY0N2FjNGNjZjA1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                        alt="">
+                </a>
+                <h3>Sneakers</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+            <div class="card movie">
+                <a href="download.html">
+                    <img src="https://external-preview.redd.it/disc-clevatess-majuu-no-ou-to-akago-to-shikabane-no-yuusha-v0-ZYKi0GbYMcO0UIATSmB5CmJh7UgWawwyPUeXK3YX85I.jpg?width=640&crop=smart&auto=webp&s=2b0ff628186ba383ca5b8f6f81c9ba64f57282ec"
+                        alt="">
+                </a>
+                <h3>Clevatess</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+            <div class="card movie">
+                <a href="">
+                    <img src="https://m.media-amazon.com/images/M/MV5BYzk2ODAyZjctNjExNS00ZDk0LWE1ZDMtZmIyNzI2NjNjNjllXkEyXkFqcGc@._V1_.jpg"
+                        alt="">
+                </a>
+                <h3>Dororo</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+            <div class="card movie">
+                <a href="">
+                    <img src="https://m.media-amazon.com/images/M/MV5BYWFhOWMxNTYtZThiMi00ZmQ5LTlmODktN2QwNzUyZjMyZGQzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                        alt="">
+                </a>
+                <h3>Dandadan</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+            <div class="card movie">
+                <a href="">
+                    <img src="https://m.media-amazon.com/images/M/MV5BNGYzNDFmMjgtZjFlMi00Yzg5LTkxMmEtOGY0N2FjNGNjZjA1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                        alt="">
+                </a>
+                <h3>dead mount death play</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+            <div class="card movie">
+                <a href="sneak download.html">
+                    <img src="https://m.media-amazon.com/images/M/MV5BNGYzNDFmMjgtZjFlMi00Yzg5LTkxMmEtOGY0N2FjNGNjZjA1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                        alt="">
+                </a>
+                <h3>Sneakers</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+        </div>
+    </main>
+    <script src="main.js"></script>
+    <script>
+        const btn =
+            document.getElementById("toggle-btn");
+        btn.addEventListener("click", () => {
+            document.body.classList.toggle("light");
+            btn.textContent = document.body.classList.contains("light")
+                ? "🌑 dark mode "
+                : "☀️ light mode";
+        });
+        const input = document.getElementById("searchInput");
+        const suggestionsBox = document.getElementById("suggestions");
+        const movies = document.querySelectorAll(".movie");
+
+        // collect titles properly
+        const movieTitles = Array.from(movies).map(m => m.querySelector("h3").textContent);
+
+        function searchMovie() {
+            let query = input.value.toLowerCase();
+            let found = false;
+
+            movies.forEach(movie => {
+                let title = movie.querySelector("h3").textContent.toLowerCase();
+                if (title.includes(query)) {
+                    movie.style.display = "block";
+                    found = true;
+                } else {
+                    movie.style.display = "none";
+                }
+            });
+
+            if (!found && query) {
+                let youtubeSearch = "https://www.youtube.com/results?search_query=" + encodeURIComponent(query + " trailer");
+                window.open(youtubeSearch, "_blank");
+            }
+
+            suggestionsBox.style.display = "none";
+        }
+
+        function resetMovies() {
+            movies.forEach(movie => {
+                movie.style.display = "block";
+            });
+        }
+
+        function clearSearch() {
+            input.value = "";
+            resetMovies();
+            suggestionsBox.style.display = "none";
+        }
+
+        // Auto-suggest
+        input.addEventListener("input", function () {
+            let query = this.value.toLowerCase();
+            if (!query) {
+                suggestionsBox.style.display = "none";
+                resetMovies();
+                return;
+            }
+
+            let matches = movieTitles.filter(title => title.toLowerCase().includes(query));
+
+            if (matches.length === 0) {
+                suggestionsBox.innerHTML = `<div>No match, search on YouTube</div>`;
+                suggestionsBox.style.display = "block";
+                suggestionsBox.firstChild.onclick = () => {
+                    let youtubeSearch = "https://www.youtube.com/results?search_query=" + encodeURIComponent(query + " movies");
+                    window.open(youtubeSearch, "_blank");
+                };
+            } else {
+                suggestionsBox.innerHTML = matches.map(title => `<div>${title}</div>`).join("");
+                suggestionsBox.style.display = "block";
+
+                Array.from(suggestionsBox.children).forEach((child, index) => {
+                    child.onclick = () => {
+                        input.value = matches[index];
+                        searchMovie();
+                    };
+                });
+            }
+        });
+
+        // Enter key triggers search
+        input.addEventListener("keydown", function (event) {
+            if (event.key === "Enter") {
+                searchMovie();
+            }
+        });
+
+    </script>
+</body>
+
+</html>
+
+
+</body>
+
+</html>

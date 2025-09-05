@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Site</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: linear-gradient(135deg, #1a1a1a, #333);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 10px;
+            width: 300px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+        }
+
+        h1 {
+            font-size: 1.8em;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 0.9em;
+            color: #bbb;
+            margin-bottom: 20px;
+        }
+
+        input {
+            padding: 10px;
+            width: 100%;
+            border: none;
+            border-radius: 5px;
+            margin-bottom: 15px;
+            font-size: 1em;
+        }
+
+        button {
+            padding: 10px;
+            width: 100%;
+            background: #ff4d4d;
+            color: white;
+            font-size: 1em;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background: #e60000;
+        }
+
+        .error {
+            color: #ff6666;
+            margin-top: 10px;
+            font-size: 0.85em;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container" id="age-gate">
+        <h1>Verification</h1>
+        <p>Please Fill In The Form </p>
+        <input type="date" id="dob" />
+        <input type="text" id="name" placeholder="Enter your username">
+        <input type="number" id="contact" placeholder="Enter your phone contact">
+        <button onclick="verifyAge()">Enter</button>
+        <div class="error" id="error-msg"></div>
+    </div>
+
+    <div class="container" id="main-content" style="display: none;">
+        <h1 id="wel"></h1>
+        <p>I hope it's worth your time.</p>
+        <a href="redirect.html">
+            <h1> Enter Site</h1>
+        </a>
+    </div>
+    <script>
+        function verifyAge() {
+            const dob = document.getElementById("dob").value;
+            const nameValue = document.getElementById("name").value.trim();
+            const contactValue = document.getElementById("contact").value.trim();
+            const wel = document.getElementById("wel");
+            const errorMsg = document.getElementById("error-msg");
+            let messages = [];
+
+            // Validate date of birth
+            if (!dob) {
+                messages.push("Please enter your date of birth.");
+            } else {
+                const today = new Date();
+                const birthDate = new Date(dob);
+                let age = today.getFullYear() - birthDate.getFullYear();
+                const monthDiff = today.getMonth() - birthDate.getMonth();
+                if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < birthDate.getDate())) {
+                    age--;
+                }
+                if (age < 18) {
+                    messages.push("Sorry, you must be at least 18 years old.");
+                }
+            }
+
+            // Validate name
+            if (!nameValue) messages.push("Please enter your phone contact");
+            if (/\d/.test(nameValue)) messages.push("Name must not contain numbers.");
+            if (/[!@#$%^&*()_+}{[\]:;?/><.\-'"`]/.test(nameValue)) messages.push("Name must not contain symbols.");
+
+            // Validate contact (optional: basic number check)
+            if (!contactValue) messages.push("Please enter your phone contact.");
+            else if (!/^\d{7,15}$/.test(contactValue)) messages.push("Contact must be numbers only (7–15 digits).");
+
+            // Show errors or proceed
+            if (messages.length > 0) {
+                errorMsg.innerHTML = messages.join("<br>");
+                return;
+            }
+
+            // Success
+            localStorage.setItem("ageVerified", "true");
+            document.getElementById("age-gate").style.display = "none";
+            document.getElementById("main-content").style.display = "block";
+            wel.textContent = `Welcome to the Site 🎉 ${nameValue}`;
+
+            // Redirect after 3 seconds
+            setTimeout(() => {
+                window.location.href = "redirect.html";
+            }, 3000);
+        }
+
+        window.onload = function () {
+            if (localStorage.getItem('ageVerified') === "true") {
+                document.getElementById("age-gate").style.display = "none";
+                document.getElementById("main-content").style.display = "block";
+            }
+        };
+
+    </script>
+</body>
+
+</html>

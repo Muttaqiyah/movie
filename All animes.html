@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MMovie site</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+    <nav id="navbar">
+        <div class="logo">🎬 MMovies</div>
+        <ul class="nav-links">
+            <li><a href="main site.html">Home</a></li>
+            <li><a href="#">Movies</a></li>
+            <li><a href="#">Series</a></li>
+            <li><a href="Anime.html">Anime</a></li>
+            <li><a href="#">cartoon</a></li>
+            <li><a href="#">animation</a></li>
+            <li><a href="redirect3.html">MMovies</a></li>
+            <li><a href="#">Downloadable</a></li>
+        </ul>
+        <button id="toggle-btn">☀️ Light Mode</button>
+        <div class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('show')">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <section style="padding: 40px; text-align: center;">
+        <h1>Welcome to MMovies Website 🍿</h1>
+    </section>
+
+    <div class="search-container">
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Search movies...">
+            <button onclick="searchMovie()">Search</button>
+            <button class="clear-btn" onclick="clearSearch()">Clear</button>
+        </div>
+        <div class="suggestions" id="suggestions"></div>
+    </div>
+
+    <!-- Movies -->
+    <div class="movies" id="moviesList">
+        <div class="movie" data-title="Avengers">
+            <h3>Avengers</h3>
+            <iframe src="https://www.youtube.com/embed/eOrNdBpGMv8"></iframe>
+        </div>
+        <div class="movie" data-title="Inception">
+            <h3>Inception</h3>
+            <iframe src="https://www.youtube.com/embed/YoHD9XEInc0"></iframe>
+        </div>
+        <div class="movie" data-title="Interstellar">
+            <h3>Interstellar</h3>
+            <iframe src="https://www.youtube.com/embed/zSWdZVtXT7E"></iframe>
+        </div>
+        <div class="movie" data-title="The Dark Knight">
+            <h3>The Dark Knight</h3>
+            <iframe src="https://www.youtube.com/embed/EXeTwQWrcwY"></iframe>
+        </div>
+    </div>
+    <main>
+        <div id="c" class="c">
+            <h4>Project</h4>
+            <p></p><br>
+            <h1> 🎬 MMovies</h1>
+            <p></p><br>
+            <h3>
+                Watch or download any movie,anime or cartoons u find interesting. We have videos from youtube and some
+                aint<br> worry not you can download your fav anime,We update every new anime.
+            </h3>
+        </div>
+        <br>
+        <p></p>
+        <!--Anime-->
+        <a href="All animes.html" class="ani">ANIME</a>
+        <br>
+        <p></p>
+        <div class="co">
+            <div class="card movie">
+                <a href="download.html">
+                    <img src="https://external-preview.redd.it/disc-clevatess-majuu-no-ou-to-akago-to-shikabane-no-yuusha-v0-ZYKi0GbYMcO0UIATSmB5CmJh7UgWawwyPUeXK3YX85I.jpg?width=640&crop=smart&auto=webp&s=2b0ff628186ba383ca5b8f6f81c9ba64f57282ec"
+                        alt="">
+                </a>
+                <h3>Clevatess</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+            <div class="card movie">
+                <a href="">
+                    <img src="https://m.media-amazon.com/images/M/MV5BYzk2ODAyZjctNjExNS00ZDk0LWE1ZDMtZmIyNzI2NjNjNjllXkEyXkFqcGc@._V1_.jpg"
+                        alt="">
+                </a>
+                <h3>Dororo</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+            <div class="card movie">
+                <a href="">
+                    <img src="https://m.media-amazon.com/images/M/MV5BYWFhOWMxNTYtZThiMi00ZmQ5LTlmODktN2QwNzUyZjMyZGQzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                        alt="">
+                </a>
+                <h3>Dandadan</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+            <div class="card movie">
+                <a href="">
+                    <img src="https://m.media-amazon.com/images/M/MV5BNGYzNDFmMjgtZjFlMi00Yzg5LTkxMmEtOGY0N2FjNGNjZjA1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                        alt="">
+                </a>
+                <h3>dead mount death play</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+        </div>
+        <br>
+        <p></p>
+        <div class="co">
+            <div class="card movie">
+                <a href="download.html">
+                    <img src="https://external-preview.redd.it/disc-clevatess-majuu-no-ou-to-akago-to-shikabane-no-yuusha-v0-ZYKi0GbYMcO0UIATSmB5CmJh7UgWawwyPUeXK3YX85I.jpg?width=640&crop=smart&auto=webp&s=2b0ff628186ba383ca5b8f6f81c9ba64f57282ec"
+                        alt="">
+                </a>
+                <h3>Clevatess</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+            <div class="card movie">
+                <a href="">
+                    <img src="https://m.media-amazon.com/images/M/MV5BYzk2ODAyZjctNjExNS00ZDk0LWE1ZDMtZmIyNzI2NjNjNjllXkEyXkFqcGc@._V1_.jpg"
+                        alt="">
+                </a>
+                <h3>Dororo</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+            <div class="card movie">
+                <a href="">
+                    <img src="https://m.media-amazon.com/images/M/MV5BYWFhOWMxNTYtZThiMi00ZmQ5LTlmODktN2QwNzUyZjMyZGQzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                        alt="">
+                </a>
+                <h3>Dandadan</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+
+            <div class="card movie">
+                <a href="">
+                    <img src="https://m.media-amazon.com/images/M/MV5BNGYzNDFmMjgtZjFlMi00Yzg5LTkxMmEtOGY0N2FjNGNjZjA1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                        alt="">
+                </a>
+                <h3>dead mount death play</h3>
+                <p>Click below to download the latest version.</p>
+            </div>
+        </div>
+        <br>
+        <p></p>
